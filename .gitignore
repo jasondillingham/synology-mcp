@@ -1,0 +1,3 @@
+/synology-mcp
+*.test
+.env
